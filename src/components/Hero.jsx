@@ -146,7 +146,7 @@ const Hero = () => {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: "url(images/background.png)",
+          backgroundImage: "url(/images/background.png)",
           // 'url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80")', // Replace with your poster image URL
         }}
       >
