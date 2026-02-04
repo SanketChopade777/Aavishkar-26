@@ -172,7 +172,7 @@ const EventCard = ({ event, onRegister, onViewDetails }) => {
                 : "bg-gradient-to-r from-gray-700 to-gray-800 hover:from-gray-600 hover:to-gray-700 cursor-not-allowed"
             }`}
           >
-            <span>{event.posterLink ? "View Details" : "Coming Soon"}</span>
+            <span>{event.posterLink ? "View Details" : "Contact to"}</span>
             {event.posterLink ? (
               <FaArrowRight className="group-hover/btn:translate-x-1 transition-transform duration-300" />
             ) : (
@@ -188,7 +188,7 @@ const EventCard = ({ event, onRegister, onViewDetails }) => {
             }`}
           >
             <span>
-              {event.registrationLink ? "Register Now" : "Coming Soon"}
+              {event.registrationLink ? "Register Now" : "Give Phone No."}
             </span>
             {event.registrationLink ? (
               <FaExternalLinkAlt className="group-hover/btn:animate-pulse" />
@@ -399,7 +399,7 @@ export const EventDetailModal = ({ event, isOpen, onClose }) => {
             {event.registrationLink ? (
               <a
                 href={event.registrationLink}
-                target="_blank"
+                // target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 bg-gradient-to-r from-green-700 to-emerald-800 py-3 rounded-xl hover:from-green-600 hover:to-emerald-700 transition-all duration-300 text-center font-bold text-white flex items-center justify-center gap-2"
               >

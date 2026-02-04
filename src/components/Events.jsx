@@ -26,7 +26,9 @@ const Events = () => {
       !event.posterLink.includes("your-poster-link") &&
       event.posterLink.startsWith("http")
     ) {
-      window.open(event.posterLink, "_blank");
+      // Navigates in the same tab
+      window.location.href = event.posterLink;
+
       toast.info(`Opening details for ${event.name}`, {
         position: "bottom-right",
         autoClose: 2000,
@@ -40,21 +42,21 @@ const Events = () => {
   };
 
   const handleRegister = (event) => {
-    // Check if registration link exists and is valid (not empty or placeholder)
     if (
       event.registrationLink &&
       event.registrationLink !== "" &&
       !event.registrationLink.includes("your-registration-link") &&
       event.registrationLink.startsWith("http")
     ) {
-      window.open(event.registrationLink, "_blank");
+      // Navigates in the same tab
+      window.location.href = event.registrationLink;
+
       toast.success(`Opening registration for ${event.name}`, {
         position: "bottom-right",
         autoClose: 3000,
         theme: "dark",
       });
     } else {
-      // Show coming soon popup
       setPopupData({
         eventName: event.name,
         type: "registration",

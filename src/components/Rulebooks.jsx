@@ -65,7 +65,7 @@ const Rulebooks = () => {
                   </div>
                   <a
                     href={getViewLink(book.link)}
-                    target="_blank"
+                    // target="_blank"
                     rel="noopener noreferrer"
                     className="bg-blue-800 p-3 rounded-lg hover:bg-blue-700 transition-colors"
                     title="View PDF"
@@ -101,7 +101,7 @@ const Rulebooks = () => {
                   </a>
                   <a
                     href={getViewLink(book.link)}
-                    target="_blank"
+                    // target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 border border-blue-700 text-blue-300 py-2 rounded-lg hover:bg-blue-800/30 transition-colors text-center"
                   >
@@ -117,7 +117,7 @@ const Rulebooks = () => {
             <div className="space-y-4">
               <a
                 href="YOUR_REGISTRATION_FORM_LINK"
-                target="_blank"
+                // target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 bg-blue-900/20 rounded-lg hover:bg-blue-800/30 transition-colors group"
               >
@@ -141,7 +141,7 @@ const Rulebooks = () => {
               </a>
               <a
                 href="https://maps.app.goo.gl/XBosBrstX2w9MfTv9"
-                target="_blank"
+                // target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 bg-blue-900/20 rounded-lg hover:bg-blue-800/30 transition-colors group"
               >
@@ -165,7 +165,7 @@ const Rulebooks = () => {
               </a>
               <a
                 href="https://maps.app.goo.gl/XBosBrstX2w9MfTv9"
-                target="_blank"
+                // target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between p-4 bg-blue-900/20 rounded-lg hover:bg-blue-800/30 transition-colors group"
               >

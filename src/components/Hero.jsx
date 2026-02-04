@@ -245,7 +245,7 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-16">
               <a
                 href="https://drive.google.com/file/d/1EXNFOxPb-eomN_oFPu5EI3I40YZccsGS/view?usp=sharing"
-                target="_blank"
+                // target="_blank"
                 rel="noopener noreferrer"
                 className="group relative overflow-hidden"
               >
@@ -258,7 +258,7 @@ const Hero = () => {
 
               <a
                 href="https://drive.google.com/file/d/1S3S5YRK3NAlfAMb3TmapuC7lfv0yxPI-/view?usp=drive_link"
-                target="_blank"
+                // target="_blank"
                 rel="noopener noreferrer"
                 className="group"
               >
