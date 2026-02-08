@@ -148,7 +148,7 @@ const EventCard = ({ event, onRegister, onViewDetails }) => {
         </div>
 
         {/* Link status indicator */}
-        <div className="mb-4">
+        {/* <div className="mb-4">
           {(!event.registrationLink || !event.posterLink) && (
             <div className="flex items-center gap-2 text-amber-400 text-sm bg-amber-900/20 px-3 py-2 rounded-lg border border-amber-700/30">
               <FaExclamationTriangle />
@@ -161,7 +161,7 @@ const EventCard = ({ event, onRegister, onViewDetails }) => {
               </span>
             </div>
           )}
-        </div>
+        </div> */}
 
         <div className="flex gap-3">
           <button
